@@ -3,11 +3,6 @@
 
 ![Retail Sales & Profitability Animated Dashboard](VBA_Retail_Sales_Dashboard.svg)
 
-An Excel VBA-based retail analytics system designed to automate data processing, data cleaning, business analysis, interactive dashboard generation, and reporting.
-
-This project transforms raw retail transaction data into structured, analysis-ready information and actionable business insights through an integrated Excel VBA automation workflow.
-
----
 
 ## Project Overview
 
@@ -90,7 +85,7 @@ After cleaning, **9,970 valid records** are retained for analysis. The system al
 
 The dashboard provides an overview of retail sales and profitability through four KPI cards and six visualizations.
 
-### Dashboard Visualizations
+#### Dashboard Visualizations
 
 - Monthly Revenue Trend
 - Revenue by Sales Channel
@@ -99,7 +94,7 @@ The dashboard provides an overview of retail sales and profitability through fou
 - Top 10 Products by Revenue
 - Order Distribution by Status
 
-### Key Performance Indicators
+#### Key Performance Indicators
 
 | KPI | Result |
 |---|---:|
@@ -108,7 +103,7 @@ The dashboard provides an overview of retail sales and profitability through fou
 | Gross Margin | 29.64% |
 | Completed Orders | 9,339 |
 
-### Key Business Insights
+#### Key Business Insights
 
 - **Top Revenue Product:** Phone Stand, generating approximately IDR 991.27 million.
 - **Highest Gross Margin Product:** Storage Box, with a gross margin of 41.78%.
