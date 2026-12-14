@@ -7,7 +7,7 @@ An Excel VBA-based retail analytics system designed to automate data processing,
 
 This project transforms raw retail transaction data into structured, analysis-ready information and actionable business insights through an integrated Excel VBA automation workflow.
 
----
+====
 
 ## Project Overview
 
